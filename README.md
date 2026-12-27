@@ -31,16 +31,16 @@ Start with a video file or a [supported web link](https://peakron.net/tutorials/
 
 Select a passage in Studio and compare the dashed original curve with the cyan preview. If the timing feels right but the strokes are too long, use **Motion** to narrow the range. In this example, the target range is 18–83.
 
-![Peakron’s Motion preview maps 22 selected nodes to a narrower stroke range beside a dance workout](images/editor-motion.webp)
+[![Peakron’s Motion preview maps 22 selected nodes to a narrower stroke range beside a dance workout](images/editor-motion.webp)](https://peakron.net/tutorials/adjust-script-range#range "Adjust the motion range")
 
 | Phase Shift | Smooth |
 | --- | --- |
-| ![Phase Shift preview showing 23 nodes shifted to the right](images/editor-phase-shift.webp) | ![Smooth preview showing softer peaks and valleys at the same timestamps](images/editor-smooth.webp) |
+| [![Phase Shift preview showing 23 nodes shifted to the right](images/editor-phase-shift.webp)](https://peakron.net/tutorials/retime-script-actions#shift "Shift the timing of a passage") | [![Smooth preview showing softer peaks and valleys at the same timestamps](images/editor-smooth.webp)](https://peakron.net/tutorials/smooth-script-motion#smooth "Smooth motion without changing timing") |
 | If the motion starts too early, delay the selected passage. Here the shift is +244 ms. | Soften abrupt changes without moving the nodes in time. This preview uses 40% smoothness. |
 
 When a step repeats, select its motion once and use **Repeat fragment**. This preview adds two copies of a six-node pattern with a 0.3-second transition between repeats. The original stays in place. Check the amber markers to see which nodes the copies will replace.
 
-![Peakron’s Repeat fragment preview shows two copies in cyan and the 12 nodes they will replace in amber](images/editor-repeat.webp)
+[![Peakron’s Repeat fragment preview shows two copies in cyan and the 12 nodes they will replace in amber](images/editor-repeat.webp)](https://peakron.net/tutorials/retime-script-actions#repeat "Repeat a passage and adjust the joins")
 
 Use **Speed check** to find fast strokes and preview a speed limit. Keep earlier versions in **History** and export the script as a `.funscript` file.
 
@@ -60,11 +60,11 @@ For synchronized device playback, connect The Handy, Lovense, Keon, Keon 2, Auto
 
 [Build a Mix](https://peakron.net/tutorials/create-your-first-mix) from scripted clips by pace and pose. Select a part on the timeline to adjust its duration, speed and range. Here, the middle part lasts 21 seconds and uses 70% of the motion range.
 
-![Peakron Mix editor with the middle part selected on a three-part timeline above the dance clips and script curve](images/mix-editor.webp)
+[![Peakron Mix editor with the middle part selected on a three-part timeline above the dance clips and script curve](images/mix-editor.webp)](https://peakron.net/tutorials/create-your-first-mix#adjust "Adjust the pace, duration and range of a Mix")
 
 To make a music video, [cut clips to the beat](https://peakron.net/tutorials/create-your-first-music-video) and adjust how often the shot changes. This 120 BPM example combines 13 clips from three videos. Export the finished video with its matching funscript.
 
-![Peakron music video editor showing a 32-second dance sequence with Balanced cut frequency and a synchronized script](images/music-video-editor.webp)
+[![Peakron music video editor showing a 32-second dance sequence with Balanced cut frequency and a synchronized script](images/music-video-editor.webp)](https://peakron.net/tutorials/rebuild-music-video#settings "Adjust music video intensity and cut frequency")
 
 ## Get started
 
