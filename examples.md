@@ -1,5 +1,31 @@
 # Peakron examples and video tutorials
 
+## Try the six-axis demo
+
+**[Download Motion Lab (ZIP)](https://raw.githubusercontent.com/Peakron/peakron/main/samples/peakron-six-axis.zip)** · 18 seconds · 1280 × 720 · Silent MP4 and six matching funscript files
+
+The animation follows the same position data as the scripts. It illustrates how six tracks work together. The curves were authored for this example and do not measure AI generation quality.
+
+1. Unzip the archive. Keep all seven files together with their original names.
+2. In **Library**, import `Motion Lab.mp4`. Choose **Import → Import script** and select `Motion Lab.funscript`, the primary track. [Link the script and video](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md) if needed.
+3. Open the script in Studio to inspect the six tracks. Use **Play with script** to preview the timing without a device.
+4. Watch the cyan stroke repeat every two seconds. At **00:06**, five more tracks start moving while the stroke keeps the same rhythm. All six scripts end at position 50.
+
+[![Six motion curves alongside a moving platform in the Motion Lab sample](images/six-axis-demo.webp)](https://raw.githubusercontent.com/Peakron/peakron/main/samples/peakron-six-axis.zip)
+
+| Track | File |
+| --- | --- |
+| L0 · Stroke | `Motion Lab.funscript` |
+| L1 · Surge | `Motion Lab.surge.funscript` |
+| L2 · Sway | `Motion Lab.sway.funscript` |
+| R0 · Twist | `Motion Lab.twist.funscript` |
+| R1 · Roll | `Motion Lab.roll.funscript` |
+| R2 · Pitch | `Motion Lab.pitch.funscript` |
+
+## Explore Peakron
+
+[![Peakron Home with a dance workout, recent videos and scripts, and quick actions for generating, mixing and editing](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/peakron-home-dance.webp)](https://github.com/Peakron/guides/blob/main/edit-export-script.md)
+
 Pick a task to see the controls in action. The short clips open as MP4 files. The guides explain each step and include troubleshooting.
 
 | Task | Watch | Follow along |
