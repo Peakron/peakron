@@ -38,6 +38,10 @@ Select a passage in Studio and compare the dashed original curve with the cyan p
 | ![Phase Shift preview showing 23 nodes shifted to the right](images/editor-phase-shift.webp) | ![Smooth preview showing softer peaks and valleys at the same timestamps](images/editor-smooth.webp) |
 | If the motion starts too early, delay the selected passage. Here the shift is +244 ms. | Soften abrupt changes without moving the nodes in time. This preview uses 40% smoothness. |
 
+When a step repeats, select its motion once and use **Repeat fragment**. This preview adds two copies of a six-node pattern with a 0.3-second transition between repeats. The original stays in place. Check the amber markers to see which nodes the copies will replace.
+
+![Peakron’s Repeat fragment preview shows two copies in cyan and the 12 nodes they will replace in amber](images/editor-repeat.webp)
+
 Use **Speed check** to find fast strokes and preview a speed limit. Keep earlier versions in **History** and export the script as a `.funscript` file.
 
 [Edit a funscript](https://github.com/Peakron/guides/blob/main/edit-export-script.md) · [Fix speed spikes](https://peakron.net/tutorials/smooth-script-motion) · [Compare versions](https://peakron.net/tutorials/manage-script-versions)
@@ -54,7 +58,13 @@ For synchronized device playback, connect The Handy, Lovense, Keon, Keon 2, Auto
 
 ## Create a Mix or music video
 
-[Build a Mix](https://peakron.net/tutorials/create-your-first-mix) from scripted clips by pace and pose. Or [cut clips to a beat](https://peakron.net/tutorials/create-your-first-music-video) and export the music video with its matching funscript.
+[Build a Mix](https://peakron.net/tutorials/create-your-first-mix) from scripted clips by pace and pose. Select a part on the timeline to adjust its duration, speed and range. Here, the middle part lasts 21 seconds and uses 70% of the motion range.
+
+![Peakron Mix editor with the middle part selected on a three-part timeline above the dance clips and script curve](images/mix-editor.webp)
+
+To make a music video, [cut clips to the beat](https://peakron.net/tutorials/create-your-first-music-video) and adjust how often the shot changes. This 120 BPM example combines 13 clips from three videos. Export the finished video with its matching funscript.
+
+![Peakron music video editor showing a 32-second dance sequence with Balanced cut frequency and a synchronized script](images/music-video-editor.webp)
 
 ## Get started
 
