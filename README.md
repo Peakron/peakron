@@ -6,7 +6,7 @@
 
 Windows x64 · macOS on Apple silicon · Debian-based Linux x64
 
-[![Peakron Studio shows a dance video beside a selected passage of its motion curve and the speed check controls](https://raw.githubusercontent.com/Peakron/guides/main/images/studio.webp)](https://github.com/Peakron/guides/blob/main/edit-export-script.md)
+[![Peakron Home with a dance workout, recent videos and scripts, and quick actions for generating, mixing and editing](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/peakron-home-dance.webp)](https://github.com/Peakron/guides/blob/main/edit-export-script.md)
 
 ## Turn a 2D or VR video into a funscript
 
