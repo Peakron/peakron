@@ -29,7 +29,16 @@ Start with a video file or a [supported web link](https://peakron.net/tutorials/
 
 ## Fine-tune a passage in the funscript editor
 
-If the timing feels right but a passage moves too fast, select that section in Studio. Use **Speed check** to find fast strokes, preview a speed limit and compare the result with the original. Keep earlier versions in History and export the script as a `.funscript` file.
+Select a passage in Studio and compare the dashed original curve with the cyan preview. If the timing feels right but the strokes are too long, use **Motion** to narrow the range. In this example, the target range is 18–83.
+
+![Peakron’s Motion preview maps 22 selected nodes to a narrower stroke range beside a dance workout](images/editor-motion.webp)
+
+| Phase Shift | Smooth |
+| --- | --- |
+| ![Phase Shift preview showing 23 nodes shifted to the right](images/editor-phase-shift.webp) | ![Smooth preview showing softer peaks and valleys at the same timestamps](images/editor-smooth.webp) |
+| If the motion starts too early, delay the selected passage. Here the shift is +244 ms. | Soften abrupt changes without moving the nodes in time. This preview uses 40% smoothness. |
+
+Use **Speed check** to find fast strokes and preview a speed limit. Keep earlier versions in **History** and export the script as a `.funscript` file.
 
 [Edit a funscript](https://github.com/Peakron/guides/blob/main/edit-export-script.md) · [Fix speed spikes](https://peakron.net/tutorials/smooth-script-motion) · [Compare versions](https://peakron.net/tutorials/manage-script-versions)
 
