@@ -2,7 +2,7 @@
 
 [Peakron](https://peakron.net/) is an AI-powered funscript generator, editor, and player for 2D and VR videos, supporting local and cloud processing, single-axis and 6-axis motion, and synchronized device playback.
 
-**[Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=product)** · [See motion styles in action](https://peakron.net/tutorials/generate-first-script#motion-style) · [Release notes](https://github.com/Peakron/downloads/releases) · [Device compatibility](https://peakron.net/devices)
+**[Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=product)** · [Watch demos and try a sample script](examples.md) · [Release notes](https://github.com/Peakron/downloads/releases) · [Device compatibility](https://peakron.net/devices)
 
 Windows x64 · macOS on Apple silicon · Debian-based Linux x64
 
@@ -49,6 +49,6 @@ For synchronized device playback, connect The Handy, Lovense, Keon, Keon 2, Auto
 
 ## Get started
 
-[Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=product_footer) · [All guides](https://github.com/Peakron/guides) · [FAQ](https://github.com/Peakron/guides/blob/main/faq.md) · [Contact support](https://peakron.net/support/contact) · [Discord](https://discord.gg/DWWAwHmQFC)
+[Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=product_footer) · [All guides](https://github.com/Peakron/guides) · [FAQ](https://github.com/Peakron/guides/blob/main/faq.md) · [Discussions](https://github.com/Peakron/peakron/discussions) · [Contact support](https://peakron.net/support/contact) · [Discord](https://discord.gg/DWWAwHmQFC)
 
 For version announcements, open [Peakron Downloads](https://github.com/Peakron/downloads) and choose **Watch → Custom → Releases**.
