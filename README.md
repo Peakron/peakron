@@ -1,31 +1,41 @@
 # Peakron · AI Funscript Generator, Editor & Player
 
-[Peakron](https://peakron.net/) is an AI-powered funscript generator, editor, and player for 2D and VR videos, supporting local and cloud processing, single-axis and 6-axis motion, and synchronized device playback.
+[Peakron](https://peakron.net/) turns 2D and VR videos into editable funscripts with AI. Choose local models or cloud processing. Generate a single stroke track or six motion axes, then preview the result alongside your video and sync a compatible device.
 
-**[Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=product)** · [Watch demos and try a sample script](examples.md) · [Release notes](https://github.com/Peakron/downloads/releases) · [Device compatibility](https://peakron.net/devices)
+**[Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=product)** · [Demos and sample files](examples.md) · [Release notes](https://github.com/Peakron/downloads/releases) · [Device compatibility](https://peakron.net/devices)
 
 Windows x64 · macOS on Apple silicon · Debian-based Linux x64
 
-[![Peakron Home with a dance workout, recent videos and scripts, and quick actions for generating, mixing and editing](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/peakron-home-dance.webp)](https://github.com/Peakron/guides/blob/main/edit-export-script.md)
+[![Three video frames mapped to points on an editable funscript curve](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/video-to-funscript.webp)](https://peakron.net/tutorials/generate-first-script)
 
 ## Turn a 2D or VR video into a funscript
 
-[![Three video frames mapped to points on an editable funscript curve](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/video-to-funscript.webp)](https://peakron.net/tutorials/generate-first-script)
+A funscript tells a device how far to move and when. Start with a video file or a [supported web link](https://peakron.net/tutorials/generate-funscript-from-link). Peakron uses [AI models trained in-house](https://github.com/Peakron/guides/blob/main/faq.md#what-makes-peakrons-video-to-funscript-generation-different) to analyze motion. You can edit the timing and range before playback.
 
-Start with a video file or a [supported web link](https://peakron.net/tutorials/generate-funscript-from-link). Generate one stroke track or six motion axes. Preview the curve alongside the video, then adjust the parts you want to change.
+[Generate your first funscript](https://github.com/Peakron/guides/blob/main/generate-first-script.md) · [Generate scripts in a batch](https://github.com/Peakron/guides/blob/main/generate-first-script.md#generate-scripts-in-a-batch) · [Link an existing script](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md)
 
-| What you have | Where to start |
-| --- | --- |
-| A video and no script | [Generate your first funscript](https://github.com/Peakron/guides/blob/main/generate-first-script.md) |
-| A video and a matching `.funscript` | [Link them in your library](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md) |
-| A stroke track you want to keep | [Add extra axes to all or part of the video](https://github.com/Peakron/guides/blob/main/generate-first-script.md#add-axes-to-an-existing-script) |
-| A folder of videos | [Generate scripts in a batch](https://github.com/Peakron/guides/blob/main/generate-first-script.md#generate-scripts-in-a-batch) |
+## Local AI models or cloud processing?
 
-### Local or Cloud processing?
+| Mode | What leaves your computer? | Where does processing happen? |
+| --- | --- | --- |
+| [Local](https://peakron.net/features/local-generation) | Analysis data. The video stays on your computer. | Local models analyze the video. Peakron generates the main stroke online and analyzes additional axes locally. |
+| Cloud | A silent copy of the video. | Peakron generates the stroke and any additional axes online. |
 
-**Local** keeps your video on your computer and sends analysis data online. **Cloud** uploads a silent copy of the video for processing. Both require sign-in, internet access and credits. You must be 18 or older to create an account.
+Both modes require sign-in, internet access and [credits](https://peakron.net/plans). You must be 18 or older to create an account. [Check local model availability](https://github.com/Peakron/guides/blob/main/generate-first-script.md#4-prepare-local-models) or [compare processing options](https://github.com/Peakron/guides/blob/main/generate-first-script.md#output-and-processing).
 
-[Compare processing options](https://github.com/Peakron/guides/blob/main/generate-first-script.md#output-and-processing) · [View plans and credits](https://peakron.net/plans)
+## Single-axis and 6-axis funscripts
+
+**Single-axis** gives you the main stroke. **[Multi-axis](https://peakron.net/features/multi-axis)** adds surge, sway, twist, roll and pitch. Already have a stroke you like? [Keep it and add axes to a selected passage](https://github.com/Peakron/guides/blob/main/generate-first-script.md#add-axes-to-an-existing-script).
+
+[![Motion demo showing an unchanged stroke curve and five additional axes starting at six seconds](images/six-axis-demo.webp)](examples.md#try-the-six-axis-demo)
+
+**[Download the 18-second video and six scripts (ZIP)](https://raw.githubusercontent.com/Peakron/peakron/main/samples/peakron-six-axis.zip)** · [How to try the demo](examples.md#try-the-six-axis-demo)
+
+Watch the first six seconds with stroke alone, then see the other five axes join in. The animation and scripts share one authored timeline. This example demonstrates synchronization independently of AI generation.
+
+## Generate a funscript from a VR video
+
+Import a supported VR video and leave **VR** on **Auto**. If Peakron treats it as a standard video, choose **On**. For a 2D video incorrectly detected as VR, choose **Off**. Choose the number of axes separately. [See the VR workflow](https://peakron.net/features/vr).
 
 ## Fine-tune a passage in the funscript editor
 
@@ -33,14 +43,22 @@ Select a passage in Studio and compare the dashed original curve with the cyan p
 
 [![Peakron’s Motion preview maps 22 selected nodes to a narrower stroke range beside a dance workout](images/editor-motion.webp)](https://peakron.net/tutorials/adjust-script-range#range "Adjust the motion range")
 
-| Phase Shift | Smooth |
-| --- | --- |
-| [![Phase Shift preview showing 23 nodes shifted to the right](images/editor-phase-shift.webp)](https://peakron.net/tutorials/retime-script-actions#shift "Shift the timing of a passage") | [![Smooth preview showing softer peaks and valleys at the same timestamps](images/editor-smooth.webp)](https://peakron.net/tutorials/smooth-script-motion#smooth "Smooth motion without changing timing") |
-| If the motion starts too early, delay the selected passage. Here the shift is +244 ms. | Soften abrupt changes without moving the nodes in time. This preview uses 40% smoothness. |
+<details>
+<summary>Compare Phase Shift, Smooth and Repeat</summary>
 
-When a step repeats, select its motion once and use **Repeat fragment**. This preview adds two copies of a six-node pattern with a 0.3-second transition between repeats. The original stays in place. Check the amber markers to see which nodes the copies will replace.
+**Phase Shift** delays or advances the selected passage. Here the motion starts too early, so a +244 ms shift moves it later.
+
+[![Phase Shift preview showing 23 nodes shifted to the right](images/editor-phase-shift.webp)](https://peakron.net/tutorials/retime-script-actions#shift "Shift the timing of a passage")
+
+**Smooth** softens abrupt changes while keeping the original timing. This preview uses 40% smoothness.
+
+[![Smooth preview showing softer peaks and valleys at the same timestamps](images/editor-smooth.webp)](https://peakron.net/tutorials/smooth-script-motion#smooth "Smooth motion without changing timing")
+
+**Repeat fragment** copies a selected pattern. This preview adds two copies of a six-node pattern with a 0.3-second transition between repeats. The original stays in place. Check the amber markers to see which nodes the copies will replace.
 
 [![Peakron’s Repeat fragment preview shows two copies in cyan and the 12 nodes they will replace in amber](images/editor-repeat.webp)](https://peakron.net/tutorials/retime-script-actions#repeat "Repeat a passage and adjust the joins")
+
+</details>
 
 Use **Speed check** to find fast strokes and preview a speed limit. Keep earlier versions in **History** and export the script as a `.funscript` file.
 
@@ -65,6 +83,20 @@ For synchronized device playback, connect The Handy, Lovense, Keon, Keon 2, Auto
 To make a music video, [cut clips to the beat](https://peakron.net/tutorials/create-your-first-music-video) and adjust how often the shot changes. This 120 BPM example combines 13 clips from three videos. Export the finished video with its matching funscript.
 
 [![Peakron music video editor showing a 32-second dance sequence with Balanced cut frequency and a synchronized script](images/music-video-editor.webp)](https://peakron.net/tutorials/rebuild-music-video#settings "Adjust music video intensity and cut frequency")
+
+## Frequently asked questions
+
+**Can I generate a funscript without uploading the video?**
+
+Yes. Choose Local on a supported computer. Your video stays on that computer, and analysis data goes online to generate the stroke. Local generation still requires internet access.
+
+**Can I preview a funscript without a device?**
+
+Yes. [Link a script to its video](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md) and select **Play with script** to check the timing on screen.
+
+**Will my device play all six axes?**
+
+The available outputs depend on your hardware, firmware and connection. [Check compatibility and axis mappings](https://github.com/Peakron/guides/blob/main/connect-device.md#3-check-the-output-settings) before enabling device output.
 
 ## Get started
 
