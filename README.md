@@ -1,18 +1,35 @@
-# Peakron · AI Funscript Generator, Editor & Player
+# Peakron · Funscript Generator, Editor & Player
 
-[Peakron](https://peakron.net/) turns 2D and VR videos into editable funscripts with AI. Choose local models or cloud processing. Generate a single stroke track or six motion axes, then preview the result alongside your video and sync a compatible device.
+[Peakron](https://peakron.net/) lets you generate, edit and play funscripts for 2D and VR videos in one desktop app. Start with your own script or a video. Fine-tune single-axis or 6-axis motion, preview it on screen and sync it with a compatible device.
 
 **[Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=product)** · [Demos and sample files](examples.md) · [Release notes](https://github.com/Peakron/downloads/releases) · [Device compatibility](https://peakron.net/devices)
 
 Windows x64 · macOS on Apple silicon · Debian-based Linux x64
 
-[![Three video frames mapped to points on an editable funscript curve](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/video-to-funscript.webp)](https://peakron.net/tutorials/generate-first-script)
+| Start with | What you can do |
+| --- | --- |
+| An existing funscript | [Link it to a video](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md) and [adjust timing, range or speed](#fine-tune-a-passage-in-the-funscript-editor). |
+| A 2D or VR video | [Generate a funscript](#turn-a-2d-or-vr-video-into-a-funscript) using local models or cloud processing. |
+| A compatible device | [Sync playback](#play-a-funscript-in-sync-with-video) and correct any delay. |
+| Several clips | [Create a Mix or music video](#create-a-mix-or-music-video) with a matching script. |
+
+## Single-axis and 6-axis funscripts
+
+A funscript tells a device how far to move and when. A **single-axis** script controls the main stroke. **[Multi-axis](https://peakron.net/features/multi-axis)** adds surge, sway, twist, roll and pitch. Already have a stroke you like? [Keep it and add axes to a selected passage](https://github.com/Peakron/guides/blob/main/generate-first-script.md#add-axes-to-an-existing-script).
+
+[![Motion demo showing an unchanged stroke curve and five additional axes starting at six seconds](images/six-axis-demo.webp)](examples.md#try-the-six-axis-demo)
+
+**[Download the 18-second video and six scripts (ZIP)](https://raw.githubusercontent.com/Peakron/peakron/main/samples/peakron-six-axis.zip)** · [How to try the demo](examples.md#try-the-six-axis-demo)
+
+Watch the first six seconds with stroke alone, then see the other five axes join in. The animation and six scripts share a timeline created specifically for this demo.
 
 ## Turn a 2D or VR video into a funscript
 
-A funscript tells a device how far to move and when. Start with a video file or a [supported web link](https://peakron.net/tutorials/generate-funscript-from-link). Peakron uses [AI models trained in-house](https://github.com/Peakron/guides/blob/main/faq.md#what-makes-peakrons-video-to-funscript-generation-different) to analyze motion. You can edit the timing and range before playback.
+Start with a video file or a [supported web link](https://peakron.net/tutorials/generate-funscript-from-link). Peakron’s [AI funscript generator](https://github.com/Peakron/guides/blob/main/faq.md#what-makes-peakrons-video-to-funscript-generation-different) analyzes motion using models trained in-house. You can edit the timing and range before playback.
 
-[Generate your first funscript](https://github.com/Peakron/guides/blob/main/generate-first-script.md) · [Generate scripts in a batch](https://github.com/Peakron/guides/blob/main/generate-first-script.md#generate-scripts-in-a-batch) · [Link an existing script](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md)
+[![Three video frames mapped to points on an editable funscript curve](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/video-to-funscript.webp)](https://peakron.net/tutorials/generate-first-script)
+
+[Generate your first funscript](https://github.com/Peakron/guides/blob/main/generate-first-script.md) · [Generate scripts in a batch](https://github.com/Peakron/guides/blob/main/generate-first-script.md#generate-scripts-in-a-batch)
 
 ## Local AI models or cloud processing?
 
@@ -22,16 +39,6 @@ A funscript tells a device how far to move and when. Start with a video file or 
 | Cloud | A silent copy of the video. | Peakron generates the stroke and any additional axes online. |
 
 Both modes require sign-in, internet access and [credits](https://peakron.net/plans). You must be 18 or older to create an account. [Check local model availability](https://github.com/Peakron/guides/blob/main/generate-first-script.md#4-prepare-local-models) or [compare processing options](https://github.com/Peakron/guides/blob/main/generate-first-script.md#output-and-processing).
-
-## Single-axis and 6-axis funscripts
-
-**Single-axis** gives you the main stroke. **[Multi-axis](https://peakron.net/features/multi-axis)** adds surge, sway, twist, roll and pitch. Already have a stroke you like? [Keep it and add axes to a selected passage](https://github.com/Peakron/guides/blob/main/generate-first-script.md#add-axes-to-an-existing-script).
-
-[![Motion demo showing an unchanged stroke curve and five additional axes starting at six seconds](images/six-axis-demo.webp)](examples.md#try-the-six-axis-demo)
-
-**[Download the 18-second video and six scripts (ZIP)](https://raw.githubusercontent.com/Peakron/peakron/main/samples/peakron-six-axis.zip)** · [How to try the demo](examples.md#try-the-six-axis-demo)
-
-Watch the first six seconds with stroke alone, then see the other five axes join in. The animation and scripts share one authored timeline. This example demonstrates synchronization independently of AI generation.
 
 ## Generate a funscript from a VR video
 
@@ -85,6 +92,10 @@ To make a music video, [cut clips to the beat](https://peakron.net/tutorials/cre
 [![Peakron music video editor showing a 32-second dance sequence with Balanced cut frequency and a synchronized script](images/music-video-editor.webp)](https://peakron.net/tutorials/rebuild-music-video#settings "Adjust music video intensity and cut frequency")
 
 ## Frequently asked questions
+
+**Can I use Peakron without generating a new script?**
+
+Yes. Import your video and its `.funscript` file, then [link them](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md). You can edit the script in Studio or play it as it is.
 
 **Can I generate a funscript without uploading the video?**
 
