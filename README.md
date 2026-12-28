@@ -1,6 +1,6 @@
-# Peakron · Automatic Funscript Generator, Editor & Player
+# Peakron · AI Funscript Generator, Editor & Player
 
-[Peakron](https://peakron.net/) automatically turns 2D and VR videos into editable funscripts. Choose local or cloud processing to generate single-axis or 6-axis motion. Fine-tune the timing and range, then sync playback with a compatible device.
+[Peakron](https://peakron.net/) uses AI to automatically generate funscripts from 2D and VR videos. Choose local models or cloud processing to create single-axis or 6-axis motion. Fine-tune the timing and range, then sync playback with a compatible device.
 
 **Already have a funscript?** Import it and start editing or playing it right away.
 
