@@ -1,6 +1,8 @@
-# Peakron · Funscript Generator, Editor & Player
+# Peakron · Automatic Funscript Generator, Editor & Player
 
-[Peakron](https://peakron.net/) lets you generate, edit and play funscripts for 2D and VR videos in one desktop app. Start with your own script or a video. Fine-tune single-axis or 6-axis motion, preview it on screen and sync it with a compatible device.
+[Peakron](https://peakron.net/) automatically turns 2D and VR videos into editable funscripts. Choose local or cloud processing to generate single-axis or 6-axis motion. Fine-tune the timing and range, then sync playback with a compatible device.
+
+**Already have a funscript?** Import it and start editing or playing it right away.
 
 **[Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=product)** · [Demos and sample files](examples.md) · [Release notes](https://github.com/Peakron/downloads/releases) · [Device compatibility](https://peakron.net/devices)
 
@@ -8,28 +10,30 @@ Windows x64 · macOS on Apple silicon · Debian-based Linux x64
 
 | Start with | What you can do |
 | --- | --- |
+| A 2D or VR video | [Generate a funscript automatically](#turn-a-2d-or-vr-video-into-a-funscript) and preview the motion alongside the video. |
 | An existing funscript | [Link it to a video](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md) and [adjust timing, range or speed](#fine-tune-a-passage-in-the-funscript-editor). |
-| A 2D or VR video | [Generate a funscript](#turn-a-2d-or-vr-video-into-a-funscript) using local models or cloud processing. |
 | A compatible device | [Sync playback](#play-a-funscript-in-sync-with-video) and correct any delay. |
 | Several clips | [Create a Mix or music video](#create-a-mix-or-music-video) with a matching script. |
 
+## Turn a 2D or VR video into a funscript
+
+A funscript tells a device how far to move and when. Open a video file or a [supported web link](https://peakron.net/tutorials/generate-funscript-from-link). Choose **Single-axis** for the main stroke or **Multi-axis** for all six tracks. Select **Local** or **Cloud**, then start generation.
+
+Peakron’s [AI funscript generator](https://github.com/Peakron/guides/blob/main/faq.md#what-makes-peakrons-video-to-funscript-generation-different) uses models trained in-house to analyze movement and build the motion curves automatically. Preview the result alongside the video and adjust any passage in the editor.
+
+[![Three video frames mapped to points on an editable funscript curve](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/video-to-funscript.webp)](https://peakron.net/tutorials/generate-first-script)
+
+[Generate your first funscript](https://github.com/Peakron/guides/blob/main/generate-first-script.md) · [Generate scripts in a batch](https://github.com/Peakron/guides/blob/main/generate-first-script.md#generate-scripts-in-a-batch)
+
 ## Single-axis and 6-axis funscripts
 
-A funscript tells a device how far to move and when. A **single-axis** script controls the main stroke. **[Multi-axis](https://peakron.net/features/multi-axis)** adds surge, sway, twist, roll and pitch. Already have a stroke you like? [Keep it and add axes to a selected passage](https://github.com/Peakron/guides/blob/main/generate-first-script.md#add-axes-to-an-existing-script).
+A **single-axis** script controls the main stroke. **[Multi-axis](https://peakron.net/features/multi-axis)** adds surge, sway, twist, roll and pitch. Already have a stroke you like? [Keep it and add axes to a selected passage](https://github.com/Peakron/guides/blob/main/generate-first-script.md#add-axes-to-an-existing-script).
 
 [![Motion demo showing an unchanged stroke curve and five additional axes starting at six seconds](images/six-axis-demo.webp)](examples.md#try-the-six-axis-demo)
 
 **[Download the 18-second video and six scripts (ZIP)](https://raw.githubusercontent.com/Peakron/peakron/main/samples/peakron-six-axis.zip)** · [How to try the demo](examples.md#try-the-six-axis-demo)
 
 Watch the first six seconds with stroke alone, then see the other five axes join in. The animation and six scripts share a timeline created specifically for this demo.
-
-## Turn a 2D or VR video into a funscript
-
-Start with a video file or a [supported web link](https://peakron.net/tutorials/generate-funscript-from-link). Peakron’s [AI funscript generator](https://github.com/Peakron/guides/blob/main/faq.md#what-makes-peakrons-video-to-funscript-generation-different) analyzes motion using models trained in-house. You can edit the timing and range before playback.
-
-[![Three video frames mapped to points on an editable funscript curve](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/video-to-funscript.webp)](https://peakron.net/tutorials/generate-first-script)
-
-[Generate your first funscript](https://github.com/Peakron/guides/blob/main/generate-first-script.md) · [Generate scripts in a batch](https://github.com/Peakron/guides/blob/main/generate-first-script.md#generate-scripts-in-a-batch)
 
 ## Local AI models or cloud processing?
 
