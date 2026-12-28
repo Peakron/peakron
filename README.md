@@ -8,6 +8,10 @@
 
 Windows x64 · macOS on Apple silicon · Debian-based Linux x64
 
+[![Peakron Home showing a dance workout, AI funscript generation, script editing, video mixing, VR and device controls](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/peakron-home-dance.webp)](https://peakron.net/)
+
+*Generate, edit and play funscripts in one desktop app.*
+
 | Start with | What you can do |
 | --- | --- |
 | A 2D or VR video | [Generate a funscript automatically](#turn-a-2d-or-vr-video-into-a-funscript) and preview the motion alongside the video. |
