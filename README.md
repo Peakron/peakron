@@ -97,21 +97,29 @@ To make a music video, [cut clips to the beat](https://peakron.net/tutorials/cre
 
 ## Frequently asked questions
 
+**Can AI generate a 6-axis funscript from a VR video?**
+
+Yes. Leave **VR** on **Auto** or select **On** if detection misses the format. Choose **Multi-axis** and click **Generate stroke + multi-axis**. [Check all six tracks](https://github.com/Peakron/guides/blob/main/faq.md#how-do-i-generate-a-6-axis-funscript-from-a-video) before playback.
+
 **Can I use Peakron without generating a new script?**
 
-Yes. Import your video and its `.funscript` file, then [link them](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md). You can edit the script in Studio or play it as it is.
+Yes. Import your video and its `.funscript` file, then [link them](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md). You can [edit and sync the existing script](https://github.com/Peakron/guides/blob/main/faq.md#how-do-i-edit-an-existing-funscript-and-sync-it-with-a-video) or play it as it is.
 
-**Can I generate a funscript without uploading the video?**
+**Can I generate a funscript locally without uploading my video?**
 
-Yes. Choose Local on a supported computer. Your video stays on that computer, and analysis data goes online to generate the stroke. Local generation still requires internet access.
+Yes. With **Local**, the video stays on your computer. Peakron sends analysis data online to generate the stroke and processes the other axes locally. You still need internet access, sign-in and credits. [Compare Local and Cloud](#local-ai-models-or-cloud-processing).
 
 **Can I preview a funscript without a device?**
 
 Yes. [Link a script to its video](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md) and select **Play with script** to check the timing on screen.
 
+**How do I create a funscript for The Handy?**
+
+Choose **Single-axis** to generate the stroke. You can preview the timing before you connect. [Set up The Handy and sync playback](https://github.com/Peakron/guides/blob/main/faq.md#how-do-i-generate-a-funscript-for-the-handy).
+
 **Will my device play all six axes?**
 
-The available outputs depend on your hardware, firmware and connection. [Check compatibility and axis mappings](https://github.com/Peakron/guides/blob/main/connect-device.md#3-check-the-output-settings) before enabling device output.
+The available outputs depend on your hardware, firmware and connection. [Check compatibility and axis mappings](https://github.com/Peakron/guides/blob/main/connect-device.md#3-check-the-output-settings) before enabling device output. For TCode controllers, see the [OSR2 and SR6 setup guide](https://github.com/Peakron/guides/blob/main/connect-device.md#osr2-and-sr6-setup-with-tcode).
 
 ## Get started
 
